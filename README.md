@@ -3,6 +3,7 @@
 Estudante de Análise e Desenvolvimento de Sistemas. Trabalho em uma clínica de radiologia odontológica e crio sistemas a partir de problemas reais dessa rotina.
 
 🔎 Em busca de estágio ou vaga júnior em back-end ou UX
+
 🌐 Portfólio: [pcjlia.com.br](https://pcjlia.com.br)
 
 ## Projetos
